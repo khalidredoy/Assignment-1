@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
 }
+/* Navbar Section */
 .nav-left {
   display: flex;
   align-items: center;
@@ -33,7 +34,51 @@ a {
   color: #fff;
   border: none;
   border-radius: 14px;
-  padding: 16px 32px;
-  font-size: 16px;
+  padding: 12px 28px;
+  font-size: 14px;
   font-weight: 600;
+  cursor: pointer;
+
 }
+
+/* Banner (Hero) Section */
+
+header{
+  background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(./assets/banner.jpg);
+  height: 90vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header-content{
+  color: white;
+  text-align: center;
+}
+.header-content h1 {
+  margin-bottom: 0px; 
+  font-size: 55px;                 
+  font-weight: 800;
+  margin-top: 50px;
+}
+.header-content p{
+  color: #e4e4e4;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  margin-bottom: 245px;
+  padding-top: 10px;
+
+}
+.btn-2{
+  background: #1d4ed8;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 16px 36px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+/* Meet the Speakers Section */
