@@ -1,93 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
 
-<body>
+  <body>
     <!-- Navbar Section -->
     <nav>
-        <!-- left side -->
-        <div class="nav-left">
-            <img class="logo" src="./assets/logo-mini.png" alt="">
-            <h2>DEVCONF <br> 2026</h2>
-        </div>
-        <!-- middle side -->
-        <div>
-            <ul>
-                <li><a href="">Speakers</a></li>
-                <li><a href="">Schedule</a></li>
-                <li><a href="">Tracks</a></li>
-                <li><a href="">Venue</a></li>
-                <li><a href="">Blog</a></li>
-
-            </ul>
-        </div>
-        <!-- right side -->
-        <div>
-            <button class="btn">Register Now</button>
-        </div>
+      <!-- left side -->
+      <div class="nav-left">
+        <img class="logo" src="./assets/logo-mini.png" alt="" />
+        <h2>
+          DEVCONF <br />
+          2026
+        </h2>
+      </div>
+      <!-- middle side -->
+      <div>
+        <ul class="nav-ul">
+          <li><a href="">Speakers</a></li>
+          <li><a href="">Schedule</a></li>
+          <li><a href="">Tracks</a></li>
+          <li><a href="">Venue</a></li>
+          <li><a href="">Blog</a></li>
+        </ul>
+      </div>
+      <!-- right side -->
+      <div>
+        <button class="btn">Register Now</button>
+      </div>
     </nav>
     <!-- Banner (Hero) Section -->
     <header>
-        <div class="header-content">
-            <h1>Code.<em> Connect.</em> Create</h1>
-            <p>Join 4,000+ engineers, founders, and builders at the premier developer <br> conference of 2026. Three
-                days of cutting-edge talks, hands-on workshops, <br> and meaningful connections.</p>
-            <button class="btn-2">Register Now</button>
-        </div>
+      <div class="header-content">
+        <h1>Code.<em> Connect.</em> Create</h1>
+        <p>
+          Join 4,000+ engineers, founders, and builders at the premier developer
+          <br />
+          conference of 2026. Three days of cutting-edge talks, hands-on
+          workshops, <br />
+          and meaningful connections.
+        </p>
+        <button class="btn-2">Register Now</button>
+      </div>
     </header>
     <!-- Meet the Speakers Section -->
 
     <section>
-        <div class="title">
-            <h1>Meet the Speakers</h1>
+      <div class="title">
+        <h1>Meet the Speakers</h1>
+      </div>
+
+      <div class="four-cards">
+        <div class="cards">
+          <img src="./assets/andrej.png" alt="" />
+          <div class="card-content">
+            <h4 class="txt-color1">AI / ML</h4>
+            <h2>Andrej Karpathy</h2>
+            <p class="txt-color2">Pretraining team, Anthropic</p>
+          </div>
         </div>
-
-        <div class="four-cards">
-
-            <div class="cards">
-                <img src="./assets/andrej.png" alt="">
-                <div class="card-content">
-                    <h4 class="txt-color1">AI / ML</h4>
-                    <h2>Andrej Karpathy</h2>
-                    <p class="txt-color2">Pretraining team, Anthropic</p>
-                </div>
-            </div>
-            <div class="cards">
-                <img src="./assets/demis.png" alt="">
-                <div class="card-content">
-                    <h4 class="txt-color1">Cloud & DevOps</h4>
-                    <h2>Demis Hassabis</h2>
-                    <p class="txt-color2">Co-Founder and CEO, Google DeepMind</p>
-                </div>
-            </div>
-            <div class="cards">
-                <img src="./assets/gary.png" alt="">
-                <div class="card-content">
-                    <h4 class="txt-color1">Frontend</h4>
-                    <h2>Gary Marcus</h2>
-                    <p class="txt-color2">Staff Engineer, Vercel</p>
-                </div>
-            </div>
-            <div class="cards">
-                <img src="./assets/mustafa.png" alt="">
-                <div class="card-content">
-                    <h4 class="txt-color1">Security</h4>
-                    <h2>Mustafa Suleyman</h2>
-                    <p class="txt-color2">CEO of Microsoft AI</p>
-                </div>
-            </div>
+        <div class="cards">
+          <img src="./assets/demis.png" alt="" />
+          <div class="card-content">
+            <h4 class="txt-color1">Cloud & DevOps</h4>
+            <h2>Demis Hassabis</h2>
+            <p class="txt-color2">Co-Founder and CEO, Google DeepMind</p>
+          </div>
         </div>
-
+        <div class="cards">
+          <img src="./assets/gary.png" alt="" />
+          <div class="card-content">
+            <h4 class="txt-color1">Frontend</h4>
+            <h2>Gary Marcus</h2>
+            <p class="txt-color2">Staff Engineer, Vercel</p>
+          </div>
+        </div>
+        <div class="cards">
+          <img src="./assets/mustafa.png" alt="" />
+          <div class="card-content">
+            <h4 class="txt-color1">Security</h4>
+            <h2>Mustafa Suleyman</h2>
+            <p class="txt-color2">CEO of Microsoft AI</p>
+          </div>
+        </div>
+      </div>
     </section>
-    
-     <!-- Secure Your Spot (Pricing) Section -->
 
-</body>
+    <!-- Secure Your Spot (Pricing) Section -->
 
+    <section>
+      <div class="container-s">
+        <div class="spot-titlee">
+          <h1>Secure Your Spot</h1>
+          <p class="little-text-1">Early-bird pricing ends August 15, 2026.</p>
+        </div>
+
+        <div class="spot-cards">
+          <div class="card">
+            <span>STANDARD</span>
+            <h2 class="card-s-h2">$399</h2>
+            <p class="card-s-p">per person</p>
+            <ul class="card-s-ul">
+              <li>Access to all 3 conference days</li>
+              <li>48 curated technical talks</li>
+              <li>2 workshop sessions</li>
+              <li>Networking lunch & coffee breaks</li>
+              <li>Conference swag bag</li>
+              <li>Digital recordings (30 days)</li>
+            </ul>
+            <button class="card-button">Get Standard</button>
+          </div>
+
+          <div class="card pro-card">
+            <span class="pro-c">PRO</span>
+            <h2 class="card-s-h2">$749</h2>
+            <p class="card-s-p">per person</p>
+            <ul class="card-s-ul">
+              <li>Everything in Standard</li>
+              <li>Unlimited workshop access</li>
+              <li>Speaker meet & greet</li>
+              <li>VIP networking dinner</li>
+              <li>Lifetime recording access</li>
+              <li>1-on-1 mentorship (30 min)</li>
+            </ul>
+            <button class="card-button-pro">Get Pro</button>
+          </div>
+
+          <div class="card">
+            <span>TEAM</span>
+            <h2 class="card-s-h2">$5,999</h2>
+            <p class="card-s-p">up to 10 people</p>
+            <ul class="card-s-ul">
+              <li>Everything in Pro (10 seats)</li>
+              <li>Dedicated team lounge access</li>
+              <li>Private workshop booking</li>
+              <li>Company logo on event page</li>
+              <li>Recruitment booth (1 day)</li>
+              <li>Priority customer support</li>
+            </ul>
+            <button class="card-button">Contact Us</button>
+          </div>
+        </div>
+    </section>
+    <!-- PLACEHOLDER SECTION — AI CHALLENGE -->
+  </body>
 </html>
