@@ -236,3 +236,25 @@ header {
   line-height: 1.6;
 }
 /* Footer Section */
+.footer {
+  background-color: #0d1b2a;
+  padding: 20px 40px;
+}
+.soc-icon img {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+.footer-sec {
+  display: flex;
+  justify-content: space-between;
+}
+.footer hr {
+  border: none;
+  border-top: 1px solid #444;
+  margin: 20px 0;
+}
+.footer-p {
+  color: white;
+  margin: 0;
+}
